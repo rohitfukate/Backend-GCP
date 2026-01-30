@@ -1,0 +1,24 @@
+
+### ✔ Data Visualization / Reporting  
+Dashboard Path:  
+`/dashboard`
+
+Includes:
+- Category breakdown  
+- Status-wise distribution  
+- Live updates after CRUD  
+
+### ✔ Third-Party API Integration  
+Example Path:  
+`/api/external/`  
+
+Data fetched from an external API and stored/displayed.
+
+---
+
+# 🖥 Local Development Setup
+
+## 1️⃣ Clone the Repositories
+```bash
+git clone https://github.com/rohitfukate/Frontend-repo
+git clone https://github.com/rohitfukate/Backend-repo
